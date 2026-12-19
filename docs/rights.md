@@ -1,4 +1,4 @@
-# Права на код и материалы
+﻿# Права на код и материалы
 
 [Документация](README.md) · [Условия ознакомления](../LICENSE) · [Команда](team.md#как-работала-команда)
 
@@ -11,12 +11,12 @@
 | Код и контракты | [Go](../backend/), [Vue](../frontend/), [Python](../ai/), [API](../contracts/) | Командный проект. Порядок использования кода указан в [LICENSE](../LICENSE) |
 | Manrope, латиница и кириллица | [Файлы WOFF2](../frontend/src/assets/), [уведомление авторов](../frontend/public/Manrope-LICENSE.txt) | The Manrope Project Authors, SIL Open Font License 1.1. Лицензия входит в веб-сборку. В [автономной сборке](../scripts/demo/build.py) текст встроен в `Vector.html` под идентификатором `manrope-license` |
 | Знак, фон и иллюстрации | [vector.svg](../frontend/src/assets/vector.svg), [orbits.svg](../frontend/src/assets/orbits.svg), [prism.webp](../frontend/src/assets/prism.webp) | До повторной публикации уточнить автора, происхождение и разрешённые способы использования каждого файла |
-| Обложки, снимки, видео и презентация | [Галерея](media/), [материалы выпуска](https://github.com/IvanZhutyaev/vector/releases/tag/v1.0.0), [титры](../scripts/demo/captions.ru.srt) | Проверить разрешения на составные элементы, в том числе графику, шрифты и звук |
+| Обложки, снимки, видео и презентация | [Галерея](media/), [материалы выпуска](https://github.com/halikovn77-stack/vector-AI-diagnost/releases/tag/v1.0.0), [титры](../scripts/demo/captions.ru.srt) | Проверить разрешения на составные элементы, в том числе графику, шрифты и звук |
 | Зависимости и веса моделей | [npm](../frontend/package-lock.json), [Go](../backend/go.mod), [Python](../ai/requirements.txt), [RAG](../ai/requirements-rag.txt) | Проверять лицензии конкретных версий и условия поставщиков моделей отдельно. Фиксация версий не заменяет проверку разрешений |
 
 ## История материалов
 
-В [коммите с обновлением интерфейса](https://github.com/IvanZhutyaev/vector/commit/2df93dce174a7941c61b87db8e7bcd0d05e2195863d19349dfe71096158f3267) впервые появились `vector.svg`, `orbits.svg` и `prism.webp`. [Материалы защиты](https://github.com/IvanZhutyaev/vector/commit/3ff72af6e82d9c57f9bb370dc24a036bd33a6054e66e1c158b127cbee25d8cae) включали слайды и трёхминутную запись. Позднее в [коммите с оформлением репозитория](https://github.com/IvanZhutyaev/vector/commit/a8180d16daf7a10526d3a3adfe53c20ae0959fea053c02978d6db71b860dcdce) появились обложки README, Social Preview и короткий ролик.
+В [коммите с обновлением интерфейса](https://github.com/halikovn77-stack/vector-AI-diagnost/commit/2df93dce174a7941c61b87db8e7bcd0d05e2195863d19349dfe71096158f3267) впервые появились `vector.svg`, `orbits.svg` и `prism.webp`. [Материалы защиты](https://github.com/halikovn77-stack/vector-AI-diagnost/commit/3ff72af6e82d9c57f9bb370dc24a036bd33a6054e66e1c158b127cbee25d8cae) включали слайды и трёхминутную запись. Позднее в [коммите с оформлением репозитория](https://github.com/halikovn77-stack/vector-AI-diagnost/commit/a8180d16daf7a10526d3a3adfe53c20ae0959fea053c02978d6db71b860dcdce) появились обложки README, Social Preview и короткий ролик.
 
 История Git показывает, кто добавил файлы. Для подтверждения авторства и условий использования нужны сведения об источниках и разрешениях. В частности, проверьте отдельно право на публичный показ материалов и право на включение кода в скачиваемый ZIP.
 

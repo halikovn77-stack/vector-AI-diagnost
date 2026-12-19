@@ -1,4 +1,4 @@
-# Работа над «Вектором»
+﻿# Работа над «Вектором»
 
 [Документация](docs/README.md) · [Практикум](docs/workshop.md) · [Архитектура](docs/architecture.md) · [Схема базы](docs/database.md) · [ИИ и данные](docs/ai.md) · [Безопасность](SECURITY.md)
 

@@ -1,10 +1,10 @@
-# История версий «Вектора»
+﻿# История версий «Вектора»
 
-[English overview](README.md) · [Документация](docs/README.md) · [Все выпуски](https://github.com/IvanZhutyaev/vector/releases)
+[English overview](README.md) · [Документация](docs/README.md) · [Все выпуски](https://github.com/halikovn77-stack/vector-AI-diagnost/releases)
 
 ## v1.0.0 — 18 декабря 2026
 
-[Открыть демо](https://ivanzhutyaev.github.io/vector/) · [Скачать выпуск](https://github.com/IvanZhutyaev/vector/releases/tag/v1.0.0) · [Проверить SHA-256](releases/v1.0.0/SHA256SUMS)
+[Открыть демо](https://halikovn77-stack.github.io/vector/) · [Скачать выпуск](https://github.com/halikovn77-stack/vector-AI-diagnost/releases/tag/v1.0.0) · [Проверить SHA-256](releases/v1.0.0/SHA256SUMS)
 
 - **Поиск.** Устранена повторная обработка русских слов. AI Core проверяет единицы измерения, а Go сверяет границы цитаты и источник. Добавлен [тест на 100 вопросах](docs/quality.md#проверка-цитат).
 - **Интерфейс.** Карта разделяет эффект выбранного процесса и общий прогноз по компании. Таблица показывает экономию до и после вычета затрат на сопровождение.
@@ -18,7 +18,7 @@
 
 Первый публичный выпуск объединяет результаты хакатона и последующей работы над проектом. Номер совпадает с версией [контракта OpenAPI](contracts/openapi.yaml). До 1.0 состав полей и поведение API могут меняться между минорными версиями.
 
-[Открыть демо](https://ivanzhutyaev.github.io/vector/) · [Скачать материалы](https://github.com/IvanZhutyaev/vector/releases/tag/v0.11.0) · [Проверить SHA-256](releases/v0.11.0/SHA256SUMS)
+[Открыть демо](https://halikovn77-stack.github.io/vector/) · [Скачать материалы](https://github.com/halikovn77-stack/vector-AI-diagnost/releases/tag/v0.11.0) · [Проверить SHA-256](releases/v0.11.0/SHA256SUMS)
 
 ### Что можно проверить
 

@@ -1,4 +1,4 @@
-# Практикум по API
+﻿# Практикум по API
 
 [Документация](README.md) · [Архитектура](architecture.md) · [Справочник API](api.md) · [OpenAPI](../contracts/openapi.yaml) · [Исходный код примеров](examples/workshop.py)
 
@@ -9,7 +9,7 @@
 Нужны Git, Docker Compose от 2.24.4, Python 3.12 или 3.13 и curl. Клиент использует только стандартную библиотеку. В чистой копии оставьте настройки по умолчанию, без `.env`. Используйте изолированный компьютер со свободными портами 5432, 8000 и 8080. [Compose для разработки](../infrastructure/docker-compose.yml) по умолчанию открывает порты только на `127.0.0.1`.
 
 ```bash
-git clone https://github.com/IvanZhutyaev/vector.git
+git clone https://github.com/halikovn77-stack/vector-AI-diagnost.git
 cd vector
 docker compose -p vector-lab -f infrastructure/docker-compose.yml up -d --build postgres ai backend
 curl -fsS --retry 20 --retry-delay 2 --retry-all-errors http://127.0.0.1:8080/readyz

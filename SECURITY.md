@@ -1,10 +1,10 @@
-# Безопасность «Вектора»
+﻿# Безопасность «Вектора»
 
 [English reporting instructions](#reporting-a-security-issue) · [Данные и ИИ](docs/ai.md#какие-данные-могут-покидать-сервер) · [Эксплуатация](DEPLOY.md)
 
 ## Как сообщить о проблеме
 
-Сообщайте об уязвимости приватно. Если на вкладке **Security** репозитория доступна кнопка **Report a vulnerability**, используйте её. Иначе свяжитесь с владельцем по адресу, опубликованному в [профиле GitHub](https://github.com/IvanZhutyaev). Если контакт недоступен, в публичном issue можно попросить только способ приватной связи.
+Сообщайте об уязвимости приватно. Если на вкладке **Security** репозитория доступна кнопка **Report a vulnerability**, используйте её. Иначе свяжитесь с владельцем по адресу, опубликованному в [профиле GitHub](https://github.com/halikovn77-stack). Если контакт недоступен, в публичном issue можно попросить только способ приватной связи.
 
 Для первого сообщения достаточно названия компонента, версии или SHA коммита, ожидаемого и фактического поведения и возможного влияния. После согласования канала передайте минимальный пример на вымышленных данных и укажите роли пользователей. Не прикладывайте токены, ключи провайдера, файлы окружения, полные журналы, корпоративные документы или дампы.
 
@@ -33,4 +33,4 @@
 
 ## Reporting a security issue
 
-Use **Security → Report a vulnerability** if available. Otherwise, contact the owner privately via the address on the [GitHub profile](https://github.com/IvanZhutyaev). If neither channel is available, request a private contact in a public issue without disclosing details. Include the affected commit, component, impact and a minimal example using synthetic data. Never send credentials, real documents or database dumps.
+Use **Security → Report a vulnerability** if available. Otherwise, contact the owner privately via the address on the [GitHub profile](https://github.com/halikovn77-stack). If neither channel is available, request a private contact in a public issue without disclosing details. Include the affected commit, component, impact and a minimal example using synthetic data. Never send credentials, real documents or database dumps.

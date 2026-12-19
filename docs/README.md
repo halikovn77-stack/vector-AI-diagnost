@@ -1,6 +1,6 @@
-# Документация «Вектора»
+﻿# Документация «Вектора»
 
-[Открыть демо](https://ivanzhutyaev.github.io/vector/) · [О проекте](../README.ru.md) · [English overview](../README.md)
+[Открыть демо](https://halikovn77-stack.github.io/vector/) · [О проекте](../README.ru.md) · [English overview](../README.md)
 
 ## С чего начать
 

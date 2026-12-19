@@ -1,4 +1,4 @@
-# Рабочий кабинет и пилоты
+﻿# Рабочий кабинет и пилоты
 
 [Документация](../README.md) · [Запуск](../guide.md) · [Документы](processes.md) · [Аналитика](management.md)
 
@@ -39,4 +39,4 @@
 
 ![Пилот прошёл проверку по времени и числу ошибок](../media/passed.png)
 
-[Проверить приёмку в демо](https://ivanzhutyaev.github.io/vector/#/demo#pilot) · [Повторить через API](../workshop.md#заказчик-и-исполнитель) · [Как устроена транзакция](../pilot-acceptance.md)
+[Проверить приёмку в демо](https://halikovn77-stack.github.io/vector/#/demo#pilot) · [Повторить через API](../workshop.md#заказчик-и-исполнитель) · [Как устроена транзакция](../pilot-acceptance.md)

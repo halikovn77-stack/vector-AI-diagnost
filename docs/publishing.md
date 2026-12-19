@@ -1,4 +1,4 @@
-# Сборка демо и выпуск «Вектора»
+﻿# Сборка демо и выпуск «Вектора»
 
 [Документация](README.md) · [Сценарии демо](demo.md) · [Публикация на GitHub Pages](#публикация) · [Выпуск](#выпуск)
 
@@ -30,11 +30,11 @@ bash scripts/demo/encode-video.sh frontend/dist/demo.webm
 
 ## Публикация
 
-После успешной проверки изменений в `main` из чистой актуальной копии этой ветки выполните `bash scripts/demo/publish-pages.sh --publish`. [Скрипт](../scripts/demo/publish-pages.sh) собирает и проверяет страницу, затем отправляет изменившийся HTML в корень ветки [gh-pages](https://github.com/IvanZhutyaev/vector/tree/gh-pages). Дождитесь публикации в [Actions](https://github.com/IvanZhutyaev/vector/actions) и проверьте результат.
+После успешной проверки изменений в `main` из чистой актуальной копии этой ветки выполните `bash scripts/demo/publish-pages.sh --publish`. [Скрипт](../scripts/demo/publish-pages.sh) собирает и проверяет страницу, затем отправляет изменившийся HTML в корень ветки [gh-pages](https://github.com/halikovn77-stack/vector-AI-diagnost/tree/gh-pages). Дождитесь публикации в [Actions](https://github.com/halikovn77-stack/vector-AI-diagnost/actions) и проверьте результат.
 
 ```bash
-curl -fsS https://ivanzhutyaev.github.io/vector/ | cmp - frontend/dist/pages/index.html
-python scripts/demo/check-pages.py --url https://ivanzhutyaev.github.io/vector/
+curl -fsS https://halikovn77-stack.github.io/vector/ | cmp - frontend/dist/pages/index.html
+python scripts/demo/check-pages.py --url https://halikovn77-stack.github.io/vector/
 ```
 
 ## Выпуск

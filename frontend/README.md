@@ -1,4 +1,4 @@
-# Вектор — frontend
+﻿# Вектор — frontend
 
 Vue 3, TypeScript и Vite. Рабочее пространство использует Go Backend через REST API, а не локальные демонстрационные записи.
 

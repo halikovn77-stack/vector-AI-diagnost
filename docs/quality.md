@@ -1,6 +1,6 @@
-# Как проверить «Вектор»
+﻿# Как проверить «Вектор»
 
-[Документация](README.md) · [Запуск](guide.md) · [Все запуски GitHub Actions](https://github.com/IvanZhutyaev/vector/actions) · [Проверка демо](publishing.md#локальная-проверка)
+[Документация](README.md) · [Запуск](guide.md) · [Все запуски GitHub Actions](https://github.com/halikovn77-stack/vector-AI-diagnost/actions) · [Проверка демо](publishing.md#локальная-проверка)
 
 Для проверки pull request откройте вкладку **Checks**. На ветке `main` те же проверки можно запустить вручную через **Actions → Run workflow**.
 
@@ -162,7 +162,7 @@ go test -tags=integration -run '^(TestSearchSnapshot|TestLatestDiagnostics)$' ./
 go test -tags=integration -run '^$' -bench '^BenchmarkScopedSearch$' -benchmem -benchtime=10x -count=5 ./internal/knowledge
 ```
 
-Пример сравнения с [версией до оптимизации](https://github.com/IvanZhutyaev/vector/commit/95f53bd9bfb49481571adf0f905b02a83440341d88a0dbec8d862d6abe9d8ddc) на PostgreSQL 16, Linux amd64, четыре ядра. В базе было 10 учебных компаний, 32 000 фрагментов и 50 000 диагностик. Поиск ограничен одной компанией. В таблице приведены медианы пяти серий по десять операций. Время включает обмен с PostgreSQL по loopback и ранжирование. Векторы подготовлены заранее, генерация ответа исключена.
+Пример сравнения с [версией до оптимизации](https://github.com/halikovn77-stack/vector-AI-diagnost/commit/95f53bd9bfb49481571adf0f905b02a83440341d88a0dbec8d862d6abe9d8ddc) на PostgreSQL 16, Linux amd64, четыре ядра. В базе было 10 учебных компаний, 32 000 фрагментов и 50 000 диагностик. Поиск ограничен одной компанией. В таблице приведены медианы пяти серий по десять операций. Время включает обмен с PostgreSQL по loopback и ранжирование. Векторы подготовлены заранее, генерация ответа исключена.
 
 | Режим | Было, мс | Стало, мс | Было, байт/запрос | Стало, байт/запрос |
 | --- | ---: | ---: | ---: | ---: |

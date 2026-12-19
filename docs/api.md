@@ -1,4 +1,4 @@
-# API
+﻿# API
 
 Go Backend обслуживает [публичный API](../contracts/openapi.yaml). Формат обмена — JSON по HTTP.
 

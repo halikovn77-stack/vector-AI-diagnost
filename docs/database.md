@@ -1,4 +1,4 @@
-# Данные и транзакции PostgreSQL
+﻿# Данные и транзакции PostgreSQL
 
 [Документация](README.md) · [Архитектура](architecture.md) · [Миграции](../backend/internal/migrate/migrations/) · [Практикум](workshop.md) · [Резервирование](../DEPLOY.md#обновление-и-восстановление)
 
